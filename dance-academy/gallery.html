@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Pirouette Dance Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">Pirouette<span>.</span></a>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="header-cta">
+                    <a href="contact.html" class="btn btn-primary">Join Classes</a>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-close" id="mobileClose">&times;</div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- SECTION 1: Hero Banner -->
+        <section class="gallery-hero">
+            <div class="gallery-hero-image">
+                <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1600" alt="Dance Gallery">
+            </div>
+            <div class="gallery-hero-overlay">
+                <div class="container">
+                    <h1>Dance Gallery</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Ballet Photo Grid -->
+        <section class="ballet-gallery">
+            <div class="container">
+                <div class="section-title">
+                    <p>Classical Elegance</p>
+                    <h2>Ballet</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-large">
+                        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=800" alt="Ballet dancer">
+                        <div class="gallery-overlay">
+                            <span>Swan Lake Performance</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=500" alt="Ballet pose">
+                        <div class="gallery-overlay">
+                            <span>Pointe Work</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1516571137338-a7b37c601a35?w=500" alt="Ballet class">
+                        <div class="gallery-overlay">
+                            <span>Morning Class</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=500" alt="Ballet practice">
+                        <div class="gallery-overlay">
+                            <span>Technique</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=500" alt="Stage performance">
+                        <div class="gallery-overlay">
+                            <span>Annual Recital</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Contemporary Dance Gallery -->
+        <section class="contemporary-gallery">
+            <div class="container">
+                <div class="section-title">
+                    <p>Modern Expression</p>
+                    <h2>Contemporary</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600" alt="Contemporary dance">
+                        <div class="gallery-overlay">
+                            <span>Flow & Motion</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item gallery-large">
+                        <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=900" alt="Contemporary performance">
+                        <div class="gallery-overlay">
+                            <span>Spring Showcase</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1505033575518-a36ea3efb1ab?w=600" alt="Modern dance">
+                        <div class="gallery-overlay">
+                            <span>Improvisation</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517866184231-7ef54d6e9e38?w=600" alt="Dance movement">
+                        <div class="gallery-overlay">
+                            <span>Expression</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Studio Practice Moments -->
+        <section class="studio-gallery">
+            <div class="container">
+                <div class="section-title">
+                    <p>Behind the Scenes</p>
+                    <h2>Studio Practice</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=600" alt="Practice session">
+                        <div class="gallery-overlay">
+                            <span>Group Practice</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Stretching">
+                        <div class="gallery-overlay">
+                            <span>Warm Up</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1516571137338-a7b37c601a35?w=600" alt="Training">
+                        <div class="gallery-overlay">
+                            <span>Technique Training</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=600" alt="Rehearsal">
+                        <div class="gallery-overlay">
+                            <span>Rehearsal</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600" alt="Choreography">
+                        <div class="gallery-overlay">
+                            <span>Choreography</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=600" alt="Class">
+                        <div class="gallery-overlay">
+                            <span>Evening Class</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Video Section -->
+        <section class="video-section">
+            <div class="container">
+                <div class="section-title">
+                    <p>Watch & Learn</p>
+                    <h2>Performance Videos</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="video-grid">
+                    <div class="video-card video-featured">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?w=1000" alt="Featured performance">
+                            <div class="video-overlay">
+                                <div class="play-button">
+                                    <span>&#9654;</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Annual Recital 2025</h3>
+                            <p>Full performance from our annual showcase featuring all dance programs.</p>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=600" alt="Ballet performance">
+                            <div class="video-overlay">
+                                <div class="play-button">
+                                    <span>&#9654;</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Ballet Highlights</h3>
+                            <p>Best moments from our ballet program performances.</p>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600" alt="Contemporary performance">
+                            <div class="video-overlay">
+                                <div class="play-button">
+                                    <span>&#9654;</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Contemporary Showcase</h3>
+                            <p>Expressive contemporary dance performances.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">Pirouette<span>.</span></div>
+                    <p>Where passion meets precision. Nurturing dancers since 1985 with world-class instruction and a supportive community.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-info">
+                        <p><span>&#9742;</span> (555) 123-4567</p>
+                        <p><span>&#9993;</span> info@pirouetteacademy.com</p>
+                        <p><span>&#128205;</span> 123 Dance Avenue, Artistry City</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">&#128247;</a>
+                        <a href="#" aria-label="Facebook">&#128100;</a>
+                        <a href="#" aria-label="YouTube">&#9654;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pirouette Dance Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

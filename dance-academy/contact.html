@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Pirouette Dance Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">Pirouette<span>.</span></a>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="header-cta">
+                    <a href="contact.html" class="btn btn-primary">Join Classes</a>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-close" id="mobileClose">&times;</div>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- SECTION 1: Hero Banner -->
+        <section class="contact-hero">
+            <div class="contact-hero-image">
+                <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=1600" alt="Contact Us">
+            </div>
+            <div class="contact-hero-overlay">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Contact Info Cards -->
+        <section class="contact-info-section">
+            <div class="container">
+                <div class="section-title">
+                    <p>Get in Touch</p>
+                    <h2>Contact Information</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="contact-cards-grid">
+                    <div class="contact-info-card">
+                        <div class="card-icon">
+                            <span>&#9742;</span>
+                        </div>
+                        <h3>Phone</h3>
+                        <p>(555) 123-4567</p>
+                        <p>(555) 987-6543</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="card-icon">
+                            <span>&#9993;</span>
+                        </div>
+                        <h3>Email</h3>
+                        <p>info@pirouetteacademy.com</p>
+                        <p>admissions@pirouetteacademy.com</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="card-icon">
+                            <span>&#128205;</span>
+                        </div>
+                        <h3>Address</h3>
+                        <p>123 Dance Avenue</p>
+                        <p>Artistry City, AC 12345</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-form-grid">
+                    <div class="form-image">
+                        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=800" alt="Dance studio">
+                    </div>
+                    <div class="form-wrapper">
+                        <div class="section-title" style="text-align: left; margin-bottom: 30px;">
+                            <p>Send a Message</p>
+                            <h2>Contact Form</h2>
+                            <div class="divider" style="margin: 20px 0 0 0;"></div>
+                        </div>
+                        <form id="contactForm" class="modern-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" placeholder="Tell us about your dance experience and what you're looking for..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <span class="btn-arrow">&#8594;</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: Google Map -->
+        <section class="map-section">
+            <div class="map-container">
+                <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=1600" alt="Dance Studio Location" class="map-placeholder">
+                <div class="map-overlay">
+                    <div class="map-pin">
+                        <span>&#128205;</span>
+                    </div>
+                    <h3>Pirouette Dance Academy</h3>
+                    <p>123 Dance Avenue, Artistry City</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: Call to Action -->
+        <section class="contact-cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Book Your First Dance Class Today</h2>
+                    <p>Take the first step on your dance journey. Our expert instructors are ready to help you discover your potential and passion for dance.</p>
+                    <a href="contact.html" class="btn btn-primary btn-large">Join Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">Pirouette<span>.</span></div>
+                    <p>Where passion meets precision. Nurturing dancers since 1985 with world-class instruction and a supportive community.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="achievements.html">Achievements</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-info">
+                        <p><span>&#9742;</span> (555) 123-4567</p>
+                        <p><span>&#9993;</span> info@pirouetteacademy.com</p>
+                        <p><span>&#128205;</span> 123 Dance Avenue, Artistry City</p>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">&#128247;</a>
+                        <a href="#" aria-label="Facebook">&#128100;</a>
+                        <a href="#" aria-label="YouTube">&#9654;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pirouette Dance Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
